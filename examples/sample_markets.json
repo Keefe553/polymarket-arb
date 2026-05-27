@@ -1,0 +1,29 @@
+{
+  "markets": [
+    {
+      "market_id": "binary-001",
+      "question": "Will Example resolve yes?",
+      "venue": "international",
+      "event_id": "event-001",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {"outcome": "Yes", "token_id": "yes-001", "bid": 0.44, "ask": 0.45, "bid_size": 80, "ask_size": 75},
+        {"outcome": "No", "token_id": "no-001", "bid": 0.49, "ask": 0.50, "bid_size": 90, "ask_size": 70}
+      ]
+    },
+    {
+      "market_id": "multi-001",
+      "question": "Which example outcome wins?",
+      "venue": "international",
+      "event_id": "event-002",
+      "active": true,
+      "closed": false,
+      "outcomes": [
+        {"outcome": "A", "token_id": "a-001", "bid": 0.28, "ask": 0.30, "ask_size": 50},
+        {"outcome": "B", "token_id": "b-001", "bid": 0.28, "ask": 0.30, "ask_size": 50},
+        {"outcome": "C", "token_id": "c-001", "bid": 0.33, "ask": 0.35, "ask_size": 50}
+      ]
+    }
+  ]
+}
